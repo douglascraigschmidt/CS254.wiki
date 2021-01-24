@@ -6,6 +6,7 @@
 # Tuesday
 
 # Wednesday
+* 8am to 8:45am: Doug Schmidt
 
 # Thursday
 
