@@ -105,3 +105,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 17. **Which Versions of Gradle-related Tools Should Be Used?**
 
     The Android Studio projects supplied for this course specifically designated certain versions of the Android gradle plugin and gradle version to work around bugs with latest versions of Android. The Android gradle plugin version should be 3.6.3 and the gradle version should be 5.4.*.  Please resist the urge to click "upgrade" when Android Studio prompts you about using newer versions of gradle since this will break the auto-grader!
+
+18. **Where Should Review Comments for Assignment Xa Be Made?**
+
+    When you address my comments for assignment Xa (where 'X' is 1, 2, 3, etc.) please feel free to only integrate these changes into assignment Xb (i.e., the subsequent version of the assignment).  I won't re-review anything in assignment Xa after my first review, so there's no need to put them there unless assignment Xb isn't available yet and you want to start addressing my comments right away.
