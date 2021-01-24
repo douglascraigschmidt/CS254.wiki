@@ -6,6 +6,7 @@
 * 12:00pm to 2:00pm: Chris Rorex
 
 # Tuesday
+* 5:30pm to 6:30pm: Yipu Gao
 
 # Wednesday
 * 8am to 8:45am: Doug Schmidt
@@ -15,7 +16,10 @@
 
 # Thursday
 * 12:50pm to 1:50pm: Yu Ji
+* 5:30pm to 6:30pm: Yipu Gao
 
 # Friday
 * 12:00pm to 2:00pm: Chris Rorex
+* 2:00pm to 4:00pm: Yipu Gao
+
 
