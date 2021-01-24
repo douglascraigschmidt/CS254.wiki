@@ -91,13 +91,17 @@
 15. **How Can We Match the Version of Android Studio with the build.gradle Files?**
 
     The "android" variable in the root build.gradle file in each assignment should always be changed to match the Android Studio IDE that's being used.
-For example, if you're using Android Studio 4.1.1 (which is the n.n.n version
+For example, if you're using Android Studio 4.2.3 (which is the n.n.n version
 number found in the Android Studio IDE "about" dialog) then the "android" variable in build.gradle should be
 
-                android : '4.1.1'
+                android : '4.2.3'
 
     Normally the IDE will prompt you to automatically upgrade that version number when you load an old project. But sometimes students miss that prompt or dismiss it, so if you're having weird problems then you'll need to update this value in the build.gradle file manually.
 
 16. **Is It Necessary to Fix Defects from Previous Assignments in Later Assignments or is Each Assignment Graded Independently?**
 
     It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
+
+17. **Which Versions of Gradle-related Tools Should Be Used?**
+
+    The Android Studio projects supplied for this course specifically designated certain versions of the Android gradle plugin and gradle version to work around bugs with latest versions of Android. The Android gradle plugin version should be 3.6.3 and the gradle version should be 5.4.*.  Please resist the urge to click "upgrade" when Android Studio prompts you about using newer versions of gradle since this will break the auto-grader!
