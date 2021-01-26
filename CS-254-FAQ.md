@@ -104,7 +104,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 
 17. **Which Versions of Gradle-related Tools Should Be Used?**
 
-    The Android Studio projects supplied for this course specifically designated certain versions of the Android gradle plugin and gradle itself to work around bugs with recent versions of Android. The Android gradle plugin version should be 3.6.3 (this is set in the top-level build.gradle file we supply in each programming assignment project) and the gradle version should be 5.6.4 (set in the gradle/wrapper/gradle-wrapper.properties file as distributionUrl=https\://services.gradle.org/distributions/gradle-5.6.4-all.zip).  Please resist the urge to click "upgrade" when Android Studio prompts you about using newer versions of gradle since this will break the auto-grader!
+    The Android Studio projects supplied for this course specifically designated certain versions of the Android gradle plugin to work around bugs with recent versions of Android. The Android gradle plugin version should be 3.6.4 (this is set in the top-level build.gradle file we supply in each programming assignment project).  Please resist the urge to click "yes" when Android Studio prompts you about upgrading to newer versions of the gradle plugin since this will break the auto-grader!
 
 18. **Where Should Review Comments for Assignment Xa Be Made?**
 
