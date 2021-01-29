@@ -102,10 +102,6 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 
     It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
 
-17. **Which Versions of Gradle-related Tools Should Be Used?**
-
-    The Android Studio projects supplied for this course specifically designated certain versions of the Android gradle plugin to work around bugs with recent versions of Android. The Android gradle plugin version should be 3.6.4 (this is set in the top-level build.gradle file we supply in each programming assignment project).  The auto grader plugin used to grade your assignments requires all assignment projects' root build.gradle file to include version 3.6.4 of that Android Gradle plugin. Therefore, please ignore any requests that the IDE makes when you start the project to upgrade your Android Gradle plugin. If you forget and agree to upgrade the gradle plugin, then the next time a gradle sink is performed, it will throw an exception informing you that you are running the incorrect version and should instead be running version 3.6.4.  If your gradle plugin gets out of sync with version 3.6.4 please don't edit the version number in the build.gradle file, but instead re-clone my skeleton repo and then copy over the original build.gradle file.
-
-18. **Where Should Review Comments for Assignment Xa Be Made?**
+17. **Where Should Review Comments for Assignment Xa Be Made?**
 
     When you address my comments for assignment Xa (where 'X' is 1, 2, 3, etc.) please feel free to only integrate these changes into assignment Xb (i.e., the subsequent version of the assignment).  I won't re-review anything in assignment Xa after my first review, so there's no need to put them there unless assignment Xb isn't available yet and you want to start addressing my comments right away.
