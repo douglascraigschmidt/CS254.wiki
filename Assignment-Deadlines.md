@@ -1,4 +1,4 @@
-The following are the various due dates for the programming assignments in this course:
+The following are the various due dates for the programming assignments for undergraduate (and graduate) students taking the version of this course that began on January 25th:
 
 [Assignment 1a](https://github.com/douglascraigschmidt/CS254/tree/master/assignment1a)
 * Initial submission: 11:59pm on Wednesday, February 3rd,
