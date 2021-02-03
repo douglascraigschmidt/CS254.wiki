@@ -104,7 +104,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 
 17. **Where Should Review Comments for Assignment Xa Be Made?**
 
-    When you address my comments for assignment Xa (where 'X' is 1, 2, 3, etc.) please feel free to only integrate these changes into assignment Xb (i.e., the subsequent version of the assignment).  I won't re-review anything in assignment Xa after my first review, so there's no need to put them there unless assignment Xb isn't available yet and you want to start addressing my comments right away.
+    When you address my comments for assignment Xa (where 'X' is 1, 2, 3, etc.) please feel free to only integrate these changes into assignment Xb (i.e., the subsequent version of the assignment).  Of course, you'll still need copy-and-paste your code in assignment Xa to into assignment Xb and revise it to address my comments.  However, I won't re-review anything in assignment Xa after my first review, so there's no need to put them there unless assignment Xb isn't available yet and you want to start addressing my comments right away.  
 
 18. **When addressing review comments on our assignments, should these comments be kept in the code?**
 
