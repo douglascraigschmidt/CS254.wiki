@@ -14,4 +14,8 @@ The following are the various due dates for the programming assignments for Mast
 
 [Assignment 2b](https://github.com/douglascraigschmidt/CS254/tree/master/assignment2b)
 * Initial submission: Tuesday, February 23rd by 11:59pm
-* Revised submission: TBA
+* Revised submission: Monday, March 8th by 11:59pm
+
+[Assignment 3a](https://github.com/douglascraigschmidt/CS254/tree/master/assignment3a)
+* Initial submission: Wednesday, March 10th by 11:59pm
+* Revised submission: with assignment 3b submission
