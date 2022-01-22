@@ -12,6 +12,7 @@
 * 1:30pm to 3:00pm: Skyler Grandel (Zoom)
 
 # Thursday
+* 9:30am to 11:30am: Sunnie Qu (Zoom)
 * 12:30pm to 2:00pm: Hannah Schrager (FGH 226)
 
 # Friday
