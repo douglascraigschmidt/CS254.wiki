@@ -5,9 +5,11 @@
 
 # Tuesday
 * 12:30pm to 2:00pm: Hannah Schrager (FGH 226)
+* 1:30pm to 3:00pm: Skyler Grandel (Zoom)
 
 # Wednesday
 * 7:30am to 8:45am: Doug Schmidt
+* 1:30pm to 3:00pm: Skyler Grandel (Zoom)
 
 # Thursday
 * 12:30pm to 2:00pm: Hannah Schrager (FGH 226)
