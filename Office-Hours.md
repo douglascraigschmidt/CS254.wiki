@@ -4,13 +4,13 @@
 * 7:30am to 8:45am: Doug Schmidt
 
 # Tuesday
-* 12:30pm to 2:00pm: Hannah Schrager
+* 12:30pm to 2:00pm: Hannah Schrager (FGH 226)
 
 # Wednesday
 * 7:30am to 8:45am: Doug Schmidt
 
 # Thursday
-* 12:30pm to 2:00pm: Hannah Schrager
+* 12:30pm to 2:00pm: Hannah Schrager (FGH 226)
 
 # Friday
 
