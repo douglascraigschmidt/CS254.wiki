@@ -8,5 +8,8 @@ The following are the various due dates for the programming assignments for unde
 * Initial submission: Monday, February 7th at 11:59pm
 * Revised submission: with assignment 1b final submission
 
+[Assignment 2a](https://github.com/douglascraigschmidt/CS254/tree/master/assignment2a)
+* Initial submission: Friday, February 18th at 11:59pm
+* Revised submission: with assignment 1b final submission
 
 
