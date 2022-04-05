@@ -24,3 +24,7 @@ The following are the various due dates for the programming assignments for unde
 * Initial submission: Friday, April 1st at 11:59pm
 * Revised submission: Friday, April 8th at 11:59pm
 
+[Assignment 4a](https://github.com/douglascraigschmidt/CS254/tree/master/assignment4a)
+* Initial submission: Thursday, April 14th at 11:59pm
+* Revised submission: with the assignment 4b resubmission
+
