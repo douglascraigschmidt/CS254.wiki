@@ -100,7 +100,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 
 16. **Is It Necessary to Fix Defects from Previous Assignments in Later Assignments or is Each Assignment Graded Independently?**
 
-    It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments, which are sometimes improved throughout the semester, so it may be necessary to fix new problems identified in your previous submissions.  The goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
+    The assignments in this course are cumulative, i.e., each new assignment also includes all the previous assignments.  It's therefore very important that your later assignment submissions fix any/all problems identified by the unit tests in previous assignments. These unit tests are often improved throughout the semester, so it may be necessary to fix new problems identified in your previous submissions.  Your goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
 
 17. **Where Should Review Comments for Assignment Xa Be Made?**
 
